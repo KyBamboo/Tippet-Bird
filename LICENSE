@@ -24,7 +24,7 @@ SOFTWARE.
 
 Third-party code
 
-Tippet_Bird.html includes three.js (https://threejs.org), bundled inside the
+index.html (the game) includes three.js (https://threejs.org), bundled inside the
 file. three.js is released under the MIT License:
 
 The MIT License

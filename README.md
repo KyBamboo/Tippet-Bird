@@ -9,7 +9,9 @@ Pick a bird at the pet store, put a leather racing helmet on it, and race the ot
 
 ## Quick start
 
-1. Download **`Tippet_Bird.html`**.
+**[▶ Play in your browser](https://kybamboo.github.io/Tippet-Bird/)**, or play offline:
+
+1. Download **`index.html`**. Rename it if you like, for example to `Tippet_Bird.html`.
 2. Open it in Chrome, Edge, Firefox or Safari on a desktop or laptop.
 3. Click **New game**, buy your first bird at the pet store, and fly.
 
